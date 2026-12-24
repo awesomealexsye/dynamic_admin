@@ -47,7 +47,6 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
         $message =  "No account found with that email.";
     }
 
-    $stmt->close();
 }
 ?>
 <!DOCTYPE html>
